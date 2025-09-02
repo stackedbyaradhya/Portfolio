@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aradhya Jain | Senior Software Developer</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Particles.js Container -->
+    <div id="particles-js"></div>
+
+    <div class="main-container">
+        <!-- Main Profile Card -->
+        <header class="main-profile-card">
+            <h1>Aradhya Jain</h1>
+            <h2>Senior Software Developer | <span class="typing"></span></h2>
+            <p class="summary">Highly accomplished developer with 5+ years of experience in architecting and building complex, user-centric interfaces for Web3 platforms, focusing on DeFi and decentralized trading.</p>
+            <div class="contact-links">
+                <a href="https://www.linkedin.com/in/aradhya-jain-04b9b42bb/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="https://github.com/stackedbyaradhya" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" id="emailLink"><i class="fas fa-envelope"></i> Email Me</a>
+            </div>
+        </header>
+
+        <!-- Bento Box Grid -->
+        <main class="bento-grid">
+            <div class="bento-card experience-card">
+                <h3><i class="fas fa-briefcase"></i> Experience</h3>
+                <div class="job">
+                    <h4>Senior Software Developer @ STXN</h4>
+                    <p>Led frontend architecture for intent-based systems, focusing on MEV optimization. Spearheaded integration of critical smart contracts like Laminator and Callbreaker, and drove code quality by achieving over 90% test coverage with Jest.</p>
+                </div>
+                <div class="job">
+                    <h4>Senior Software Developer @ Metallex</h4>
+                    <p>Spearheaded UI development for a decentralized trading platform. Implemented complex interfaces for a Decentralized Order Book, Cross-Chain Trading, and Derivatives Markets using ReactJs and Redux.</p>
+                </div>
+                 <div class="job">
+                    <h4>Software Developer @ Upwork</h4>
+                    <p>Architected a revamped fintech Dapp with Next.js (SSR/SSG), implemented EIP712 signature types and gasless transactions, and designed complex DeFi solutions including a derivatives-based AMM.</p>
+                </div>
+            </div>
+            <div class="bento-card skills-card">
+                 <h3><i class="fas fa-code"></i> Languages</h3>
+                 <div class="pills">
+                    <span>Javascript (ES6+)</span>
+                    <span>TypeScript</span>
+                 </div>
+            </div>
+            <div class="bento-card skills-card">
+                 <h3><i class="fab fa-react"></i> Frontend</h3>
+                 <div class="pills">
+                    <span>ReactJS</span>
+                    <span>NextJS</span>
+                    <span>Redux</span>
+                    <span>Tailwind CSS</span>
+                 </div>
+            </div>
+            <div class="bento-card skills-card">
+                 <h3><i class="fas fa-server"></i> Backend</h3>
+                 <div class="pills">
+                    <span>Node.js</span>
+                    <span>ExpressJs</span>
+                    <span>PostgreSQL</span>
+                    <span>Redis</span>
+                 </div>
+            </div>
+             <div class="bento-card skills-card">
+                 <h3><i class="fab fa-ethereum"></i> Web3</h3>
+                 <div class="pills">
+                    <span>ethers.js</span>
+                    <span>wagmi</span>
+                    <span>Smart Contracts</span>
+                 </div>
+            </div>
+            <div class="bento-card contact-card">
+                 <h3>Let's Collaborate</h3>
+                 <p>Have an interesting project? I'd love to hear about it.</p>
+                 <button id="contactBtn" class="btn">Get In Touch</button>
+            </div>
+        </main>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Contact Me</h2>
+            <form id="contactForm">
+                <div class="form-row">
+                    <input type="text" name="name" placeholder="Name" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                </div>
+                <textarea name="message" placeholder="Your message" rows="5" required></textarea>
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JS Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+</body>
+</html>
